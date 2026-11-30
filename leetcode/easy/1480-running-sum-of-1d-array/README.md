@@ -46,9 +46,9 @@ Output: [3,4,6,16,17]
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 11.9 MB (beats 38.53%)  
-**Submitted:** 2026-11-26T17:55:13.491Z  
+**Runtime:** 1 ms (beats 5.77%)  
+**Memory:** 11.9 MB (beats 12.28%)  
+**Submitted:** 2026-11-30T08:26:17.488Z  
 
 ```c
 /**
