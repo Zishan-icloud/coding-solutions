@@ -44,7 +44,7 @@ Explanation: 2 does not exist in nums so return -1
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 9.9 MB (beats 58.69%)  
-**Submitted:** 2026-11-30T08:18:41.409Z  
+**Submitted:** 2026-11-30T08:25:19.915Z  
 
 ```c
 int search(int* nums, int numsSize, int target) {
